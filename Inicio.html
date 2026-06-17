@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AML Silva & Asociados</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-white text-gray-800">
+<header id="header" class="fixed w-full top-0 left-0 z-50 transition-all duration-500">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center text-white">
+        <h1 class="flex items-center font-bold text-lg tracking-wide">
+            <div class="h-24 w-24 overflow-hidden mr-4 flex items-center justify-center">
+                <img 
+                    src="https://limegreen-stork-172639.hostingersite.com/wp-content/uploads/2026/03/logo-del-encabezado.png" 
+                    alt="Logo AML"
+                    class="h-full w-full object-cover scale-150"
+                >
+            </div>
+            AML Silva & Asociados
+        </h1>
+        <div class="hidden md:flex items-center space-x-8 text-sm font-medium">
+            <nav class="space-x-8">
+                <a href="Inicio.html" class="hover:text-gray-300 transition">Inicio</a>
+                <a href="Servicios.html" class="hover:text-gray-300 transition">Servicios</a>
+                <a href="Contacto.html" class="hover:text-gray-300 transition">Contacto</a>
+            </nav>
+            <div class="flex items-center space-x-4 ml-12">
+                <a href="https://www.linkedin.com/in/marco-silva-cpa-96a51742/" target="_blank" class="hover:text-gray-300 transition duration-300">
+                    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M4.98 3.5C4.98 4.9 3.9 6 2.5 6S0 4.9 0 3.5 1.1 1 2.5 1 4.98 2.1 4.98 3.5zM0 8h5v16H0V8zm7.5 0H12v2.3h.1c.6-1.1 2-2.3 4.1-2.3 4.4 0 5.2 2.9 5.2 6.6V24h-5v-7.6c0-1.8 0-4.1-2.5-4.1s-2.9 1.9-2.9 4v7.7h-5V8z"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <button id="menuBtn" class="md:hidden text-white focus:outline-none">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2"
+                viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+        </button>
+    </div>
+</header>
+<div id="mobileMenu"
+    class="fixed top-0 right-0 w-72 h-full bg-[#0F1E2E] text-white
+           transform translate-x-full transition-transform duration-500
+           z-50 md:hidden shadow-2xl">
+    <div class="p-6 flex justify-between items-center border-b border-gray-700">
+        <span class="font-bold text-lg">Menú</span>
+        <button id="closeMenu" class="text-2xl">&times;</button>
+    </div>
+    <nav class="flex flex-col p-6 space-y-6 text-lg font-medium">
+        <a href="Inicio.html" class="hover:text-gray-300">Inicio</a>
+        <a href="Servicios.html" class="hover:text-gray-300">Servicios</a>
+        <a href="Contacto.html" class="hover:text-gray-300">Contacto</a>
+    </nav>
+    <div class="flex justify-center space-x-8 mt-10 text-xl">
+                <a href="https://www.linkedin.com/in/marco-silva-cpa-96a51742/" target="_blank" class="hover:text-gray-300 transition duration-300">
+                    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M4.98 3.5C4.98 4.9 3.9 6 2.5 6S0 4.9 0 3.5 1.1 1 2.5 1 4.98 2.1 4.98 3.5zM0 8h5v16H0V8zm7.5 0H12v2.3h.1c.6-1.1 2-2.3 4.1-2.3 4.4 0 5.2 2.9 5.2 6.6V24h-5v-7.6c0-1.8 0-4.1-2.5-4.1s-2.9 1.9-2.9 4v7.7h-5V8z"/>
+                    </svg>
+                </a>
+    </div>
+</div>
+   <section id="inicio"
+    class="relative min-h-screen flex items-center justify-center text-center px-6 overflow-hidden">
+    <div class="absolute inset-0 hero-bg"></div>
+    <div class="absolute inset-0 hero-overlay"></div>
+    <div class="relative text-white max-w-3xl fade-up mt-24">
+        <h2 class="text-4xl md:text-6xl font-extrabold leading-tight mb-6">
+            Servicios Contables, Fiscales y Legales en Nicaragua
+        </h2>
+
+        <p class="text-lg text-gray-200 mb-10">
+            Asesoría estratégica para empresas que buscan cumplimiento,
+            control financiero y crecimiento sostenible.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-6 justify-center">
+            <a href="#contacto"
+                class="px-8 py-4 bg-white text-black font-semibold rounded-xl shadow-lg hover:scale-105 transition duration-300">
+                Contactar Ahora
+            </a>
+
+            <a href="Servicios.html"
+                class="px-8 py-4 bg-gray-800 hover:bg-gray-700 rounded-xl shadow-lg transition duration-300">
+                Ver Servicios
+            </a>
+        </div>
+    </div>
+</section>
+    <section class="py-24 px-6 bg-white" id="porque">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-20">
+                ¿Por Qué Elegirnos?
+            </h2>
+            <div class="grid md:grid-cols-2 gap-16 items-center mb-24">
+                <div class="flex justify-center">
+                    <img src="Imagenes/high-angle-asian-women-thinking-about-new-ideas-work-project.jpg"
+                        class="w-80 h-80 md:w-96 md:h-96 rounded-full object-cover shadow-lg"
+                        style="object-position: center top;"
+                        alt="Especialistas contables trabajando">
+                </div>
+                <div class="space-y-8">
+                    <div>
+                        <h3 class="text-xl font-semibold mb-2">
+                             Especialistas en servicios contables profesionales
+                        </h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">
+                            En AML Silva & Asociados ofrecemos servicios contables confiables y precisos,
+                            enfocados en mantener la información financiera clara, ordenada y actualizada,
+                            cumpliendo con las mejores prácticas contables.
+                        </p>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-2">
+                             Cumplimiento fiscal oportuno
+                        </h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">
+                            Aseguramos el correcto cumplimiento de las obligaciones contables y fiscales,
+                            ayudando a evitar errores, retrasos y posibles sanciones ante las autoridades.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div class="space-y-8 order-2 md:order-1">
+                    <div>
+                        <h3 class="text-xl font-semibold mb-2">
+                             Análisis financiero para la toma de decisiones
+                        </h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">
+                            Brindamos información financiera clara y bien estructurada que permite evaluar
+                            el desempeño del negocio y tomar decisiones estratégicas basadas en datos reales.
+                        </p>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-2">
+                             Orden y control de la información financiera
+                        </h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">
+                            Implementamos sistemas de control contable que facilitan la organización
+                            de documentos, registros y reportes, garantizando trazabilidad y respaldo.
+                        </p>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-2">
+                             Acompañamiento contable personalizado
+                        </h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">
+                            Ofrecemos asesoría continua y atención personalizada,
+                            adaptando nuestros servicios contables a las necesidades específicas de cada empresa.
+                        </p>
+                    </div>
+                </div>
+                <div class="flex justify-center order-1 md:order-2">
+                    <img src="https://limegreen-stork-172639.hostingersite.com/wp-content/uploads/2026/03/high-angle-asian-women-thinking-about-new-ideas-work-project-scaled.jpg"
+                        class="w-80 h-80 md:w-96 md:h-96 rounded-full object-cover shadow-lg"
+                        alt="Análisis financiero">
+                </div>
+            </div>
+        </div>
+    </section>
+<section id="servicios" class="py-32 bg-gray-100 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-20">
+            <h2 class="text-4xl md:text-5xl font-semibold mb-6">
+                Nuestros Servicios
+            </h2>
+            <p class="text-gray-600 max-w-2xl mx-auto text-lg">
+                Ofrecemos diferentes asesorías que se adaptan estratégicamente a su organización.
+            </p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-10">
+           <a href="Servicios.html#auditoria" class="block">
+    <div class="service-card group p-12 relative duration-500 cursor-pointer">
+        <div class="mb-10 relative z-10">
+            <img 
+                src="https://limegreen-stork-172639.hostingersite.com/wp-content/uploads/2026/03/twin-icons-pixel-perfect-vector-260nw-2717474069.jpg"
+                alt="Icono Auditoría"
+                class="w-16 h-16 object-contain"
+            >
+        </div>
+        <h3 class="text-2xl font-semibold mb-6 relative z-10">
+            Auditoría
+        </h3>
+        <p class="text-gray-600 leading-relaxed mb-10 relative z-10">
+            Evaluación integral de procesos financieros para fortalecer
+            la transparencia, control interno y confianza empresarial.
+        </p>
+        <div class="absolute bottom-8 left-12 text-blue-600 text-xl
+                    opacity-0 group-hover:opacity-100
+                    translate-x-0 group-hover:translate-x-3
+                    transition duration-300">
+            Ver más →
+        </div>
+    </div>
+</a>
+           <a href="Servicios.html#impuestos" class="block">
+    <div class="service-card group p-12 relative duration-500 cursor-pointer">
+        <div class="mb-10 relative z-10">
+            <img 
+                src="https://limegreen-stork-172639.hostingersite.com/wp-content/uploads/2026/03/depositphotos_632416216-stock-illustration-taxes-icon-vector-logotype.jpg"
+                alt="Icono Impuestos"
+                class="w-16 h-16 object-contain"
+            >
+        </div>
+        <h3 class="text-2xl font-semibold mb-6 relative z-10">
+            Tax & Legal
+        </h3>
+        <p class="text-gray-600 leading-relaxed mb-10 relative z-10">
+            Asesoría tributaria estratégica y cumplimiento fiscal alineado
+            a la normativa vigente.
+        </p>
+        <div class="absolute bottom-8 left-12 text-blue-600 text-xl
+                    opacity-0 group-hover:opacity-100
+                    translate-x-0 group-hover:translate-x-3
+                    transition duration-300">
+            Ver más →
+        </div>
+    </div>
+</a>
+            <a href="Servicios.html#contables" class="block">
+    <div class="service-card group p-12 relative duration-500 cursor-pointer">
+        <div class="mb-10 relative z-10">
+            <img 
+                src="https://limegreen-stork-172639.hostingersite.com/wp-content/uploads/2026/03/imagen-vectorial-icono-contabilidad-puede-utilizarse-servicios-profesionales_120816-345358.avif"
+                alt="Icono Servicios Contables"
+                class="w-16 h-16 object-contain"
+            >
+        </div>
+        <h3 class="text-2xl font-semibold mb-6 relative z-10">
+            Servicios Contables
+        </h3>
+        <p class="text-gray-600 leading-relaxed mb-10 relative z-10">
+            Registro, control y análisis financiero para una gestión
+            contable clara, ordenada y confiable.
+        </p>
+        <div class="absolute bottom-8 left-12 text-blue-600 text-xl
+                    opacity-0 group-hover:opacity-100
+                    translate-x-0 group-hover:translate-x-3
+                    transition duration-300">
+            Ver más →
+        </div>
+    </div>
+</a>
+    </div>
+</section>
+<section id="contacto" class="py-28 px-6 bg-gray-50">
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-20">
+        <div>
+            <h2 class="text-5xl font-bold text-gray-900 mb-8 leading-tight">
+                Ponte en contacto con nosotros
+            </h2>
+
+            <p class="text-gray-600 text-lg mb-12 max-w-md">
+                Estamos aquí para ayudarte. Si necesitas asesoría contable,
+                fiscal o auditoría especializada, completa el formulario y
+                nuestro equipo se comunicará contigo.
+            </p>
+
+            <div class="space-y-8 text-gray-700">
+                <div>
+                    <h4 class="font-semibold text-lg">Horarios</h4>
+                    <p class="text-gray-600">Lunes a Viernes de 8:00 AM a 5:00 PM</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-lg">Correo</h4>
+                    <p class="text-gray-600">Marcosilva@amlsilva.com</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-lg">Teléfono</h4>
+                    <p class="text-gray-600">+505 7662 0241</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-lg">Ubicación</h4>
+                    <p class="text-gray-600">Managua, Nicaragua</p>
+                </div>
+                 <div>
+                    <h4 class="font-semibold text-lg">Direcciòn</h4>
+                    <p class="text-gray-600">San judas, centro salud edgar lang 2 cuadras al sur 1/2 abajo, edificio adonai</p>
+                </div>
+            </div>
+        </div>
+        <div class="bg-white p-12 rounded-3xl shadow-xl border border-gray-100">
+            <form id="amlForm" class="space-y-8">
+                <div>
+                    <label class="block text-sm font-medium mb-2">
+                        Nombre y Apellido <span class="text-red-500">*</span>
+                    </label>
+                    <input type="text" required
+                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gray-900 focus:border-gray-900 outline-none transition">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium mb-2">
+                        Empresa
+                    </label>
+                    <input type="text"
+                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gray-900 focus:border-gray-900 outline-none transition">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium mb-2">
+                        Correo Electrónico <span class="text-red-500">*</span>
+                    </label>
+                    <input type="email" required
+                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gray-900 focus:border-gray-900 outline-none transition">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium mb-2">
+                        Teléfono
+                    </label>
+                    <input type="tel"
+                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gray-900 focus:border-gray-900 outline-none transition">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium mb-2">
+                        Mensaje <span class="text-red-500">*</span>
+                    </label>
+                    <textarea rows="4" required
+                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gray-900 focus:border-gray-900 outline-none transition"></textarea>
+                </div>
+                <button type="submit"
+                    class="w-full bg-gray-900 text-white py-4 rounded-xl font-semibold tracking-wide hover:bg-gray-800 transition duration-300">
+                    Enviar Solicitud
+                </button>
+                <p id="successMsg" class="hidden text-green-600 font-medium text-center pt-4">
+                    ✔ Su mensaje ha sido enviado correctamente.
+                </p>
+            </form>
+        </div>
+    </div>
+</section>
+<footer class="bg-[#1c1c1c] text-gray-300 pt-16 pb-8 relative overflow-hidden">
+    <div class="absolute inset-0 flex justify-center items-center pointer-events-none">
+        <img 
+            src="https://limegreen-stork-172639.hostingersite.com/wp-content/uploads/2026/03/logo-del-footer.png"
+            alt="Logo AML"
+            class="w-[700px] opacity-80 object-contain"
+        >
+    </div>
+    <div class="absolute inset-0 bg-black/70"></div>
+    <div class="max-w-7xl mx-auto px-6 relative z-10">
+        <div class="flex flex-col md:flex-row justify-between items-center border-b border-gray-700 pb-6 mb-12 text-sm">
+            <div class="flex items-center gap-2 mb-4 md:mb-0">
+                <span>🕒</span>
+                <span>Lunes a Viernes · 8:00 AM – 5:00 PM</span>
+            </div>
+
+            <div class="flex gap-8">
+                <div>
+                    <strong>Nicaragua</strong> 📞 76620241
+                </div>
+                <div>
+                    <strong>Email</strong> ✉ marcosilva@amlsilva.com
+                </div>
+            </div>
+        </div>
+        <div class="grid md:grid-cols-4 gap-12">
+            <!-- Empresa -->
+            <div>
+                <h3 class="text-2xl font-bold text-white mb-4">
+                    AML Silva & Asociados
+                </h3>
+                <p class="text-sm leading-relaxed mb-6">
+                    Firma especializada en servicios contables, fiscales y legales en Nicaragua.
+                    Brindamos asesoría estratégica para empresas que buscan cumplimiento,
+                    control financiero y crecimiento sostenible.
+                </p>
+
+                <ul class="space-y-2 text-sm">
+                    <li>✔ Servicios personalizados</li>
+                    <li>✔ Cumplimiento normativo</li>
+                    <li>✔ Asesoría estratégica</li>
+                    <li>✔ Atención profesional</li>
+                </ul>
+            </div>
+
+            <!-- Servicios -->
+            <div>
+                <h4 class="text-white font-semibold mb-4">Nuestros Servicios</h4>
+                <ul class="space-y-3 text-sm">
+                    <li class="hover:text-white transition cursor-pointer">Contabilidad General</li>
+                    <li class="hover:text-white transition cursor-pointer">Auditorías</li>
+                    <li class="hover:text-white transition cursor-pointer">Asesoría Fiscal</li>
+                    <li class="hover:text-white transition cursor-pointer">Servicios Administrativos</li>
+                    <li class="hover:text-white transition cursor-pointer">Consultoría Financiera</li>
+                </ul>
+            </div>
+
+            <!-- Presencia -->
+            <div>
+                <h4 class="text-white font-semibold mb-4">Presencia Regional</h4>
+                <ul class="space-y-3 text-sm">
+                    <li>Nicaragua</li>
+                </ul>
+            </div>
+
+            <!-- Contacto -->
+            <div>
+                <h4 class="text-white font-semibold mb-4">Contáctanos</h4>
+                <p class="text-sm mb-4">
+                    Agenda una asesoría personalizada con nuestro equipo.
+                </p>
+
+                <a href="Contacto.html"
+                    class="inline-block bg-white text-black px-6 py-3 rounded-xl font-semibold shadow-md hover:scale-105 transition duration-300">
+                    Agendar Cita
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="border-t border-gray-700 mt-16 pt-6 text-center text-sm text-gray-500 relative z-10">
+        © 2026 AML Silva & Asociados · Todos los derechos reservados · 100608
+    </div>
+</footer>
+<script src="scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    scroll-behavior: smooth;
+}
+
+.line-red {
+    width: 70px;
+    height: 4px;
+    background: #c8102e;
+}
+
+.fade-section, .fade-up {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all .8s ease;
+}
+
+.fade-section.visible, .fade-up.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.service-group:hover h3 {
+    color: #c8102e;
+}
+
+.service-group img {
+    transition: transform .7s ease;
+}
+
+.service-group:hover img {
+    transform: scale(1.05);
+}
+
+.header-scrolled, header.scrolled {
+    background: #0F1E2E !important;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, .2);
+}
+
+.hero-servicios {
+    background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("https://limegreen-stork-172639.hostingersite.com/wp-content/uploads/2026/03/documento-contabilidad-mx.webp");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-overlay {
+    background: linear-gradient(to right, rgba(0, 0, 0, .75), rgba(0, 0, 0, .55));
+}
+
+.hero-bg {
+    background-image: url('https://limegreen-stork-172639.hostingersite.com/wp-content/uploads/2026/03/imagen-del-hero.png');
+    background-size: cover;
+    background-position: center;
+    animation: heroZoom 20s ease-in-out infinite alternate;
+    transform: scale(1);
+}
+
+@keyframes heroZoom {
+    0% { transform: scale(1); }
+    100% { transform: scale(1.12); }
+}
+
+.service-card {
+    border-radius: 20px;
+    border: 1px solid rgba(0,0,0,0.06);
+    background: #ffffff;
+    padding: 60px 50px !important;
+    min-height: 420px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.08), 0 5px 15px rgba(0,0,0,0.04);
+    transition: all 0.5s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.service-card:hover {
+    transform: translateY(-18px) scale(1.03);
+    box-shadow: 0 40px 100px rgba(0,0,0,0.18), 0 15px 40px rgba(0,0,0,0.10);
+}
+
+.service-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 6px;
+    height: 100%;
+    background: linear-gradient(to bottom, #111827, #374151);
+    transform: scaleY(0);
+    transform-origin: top;
+    transition: transform 0.4s ease;
+}
+
+.service-card:hover::before { transform: scaleY(1); }
+
+.service-card::after {
+    content: "";
+    position: absolute;
+    top: -40%;
+    right: -40%;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(17,24,39,0.08), transparent 70%);
+    transition: 0.5s;
+}
+
+.service-card:hover::after { transform: scale(1.2); }
+.service-card svg, .service-card img { transition: 0.4s ease; }
+.service-card:hover svg, .service-card:hover img { transform: scale(1.15); }
+
+.input-box { position: relative; }
+.input-box input, .input-box textarea {
+    width: 100%;
+    padding: 18px 0;
+    font-size: 16px;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    background: transparent;
+    outline: none;
+    transition: 0.3s;
+}
+
+.btn-premium {
+    background: linear-gradient(135deg, #111827, #1f2937);
+    color: white;
+    padding: 16px 50px;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: all 0.4s ease;
+}
