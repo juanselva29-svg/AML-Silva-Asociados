@@ -15,4 +15,5 @@ Este repositorio contiene el sitio web oficial de **AML Silva & Asociados**, una
 - Google Fonts (Inter)
 
 ## Instalación
-Solo necesitas clonar el repositorio y abrir el archivo `Inicio.html` en cualquier navegador moderno.
+Puedes ver el sitio web en funcionamiento aquí: https://amlsilva.com
+Si deseas revisar el código fuente, simplemente clona este repositorio y abre el archivo Inicio.html.
